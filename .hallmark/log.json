@@ -1,0 +1,41 @@
+[
+ {
+  "shape": "Feature Stack",
+  "theme": "kiln",
+  "axes": "dark/technical-grotesk/chromatic-red",
+  "hero": "Counter",
+  "nav": "slab",
+  "footer": "letter close",
+  "imagery": "photographs, user 12",
+  "photos": [
+   "hero-workshop",
+   "timing-belt",
+   "gearbox-clutch",
+   "anticor-fresh",
+   "engine-subframe",
+   "ac-station",
+   "windshield",
+   "sandblast-jig",
+   "arch-before",
+   "arch-after",
+   "anticor-lift",
+   "facade-sign"
+  ],
+  "entry": "index.html",
+  "fingerprint": "FeatureStack/Counter/Switcher-FeatureStack-SlabTable-Statement-Split/letter-close/restrained/photo",
+  "sections": [
+   "Hero(Counter)",
+   "Services(Switcher)",
+   "Workshop(FeatureStack)",
+   "Prices(SlabTable)",
+   "Reviews(Statement+Trio)",
+   "Contacts(Split)",
+   "Footer(LetterClose)"
+  ],
+  "signature": "direct reception smoked well beside tightly cropped two-lift Nordberg bay, display-scale price slab and unboxed Kiln statement quote",
+  "waived": [],
+  "prompt": "BestCarService Krasnoe Selo auto repair workshop strict dark graphite red accent 152-FZ zero cookies",
+  "date": "2026-12-14",
+  "mode": "build"
+ }
+]

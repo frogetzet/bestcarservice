@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>БестКарСервис в Красном Селе: автосервис, антикор, шиномонтаж</title>
+  <meta name="description" content="Автотехцентр «БестКарСервис» в Красном Селе (Санкт-Петербург, ул. Свободы, 57Т): ремонт двигателя и АКПП, пескоструйный антикор, кондиционер и шиномонтаж. Ежедневно с 10:00 до 20:00.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container nav-slab">
+      <a class="brand" href="#top" aria-label="БестКарСервис, перейти в начало страницы">
+        <span class="brand__badge">
+          <img src="assets/images/logo-orig.jpg" width="40" height="40" alt="Логотип БестКарСервис">
+        </span>
+        <span class="brand__name">БестКарСервис</span>
+      </a>
+
+      <nav aria-label="Основная навигация">
+        <ul class="nav-links">
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#workshop">Цех</a></li>
+          <li><a href="#prices">Прайс</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a class="nav-phone num" href="tel:+79313381548" aria-label="Позвонить в БестКарСервис по номеру +7 931 338-15-48">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span class="nav-phone__full">+7 (931) 338-15-48</span>
+        <span class="nav-phone__short">Позвонить</span>
+      </a>
+    </div>
+
+    <nav class="mobile-jump" aria-label="Быстрый переход по разделам">
+      <a href="#services" data-jump="services">Услуги</a>
+      <a href="#workshop" data-jump="workshop">Цех</a>
+      <a href="#prices" data-jump="prices">Прайс</a>
+      <a href="#reviews" data-jump="reviews">Отзывы</a>
+      <a href="#contacts" data-jump="contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Section 1: Counter Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 id="hero-title">Ремонт и антикор на Свободы, 57Т</h1>
+          <p class="lead">Двигатели, коробки передач, пескоструйный антикор и шиномонтаж в Красном Селе ежедневно.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="tel:+79313381548">Позвонить мастеру</a>
+            <a class="btn btn--quiet" href="#services">Выбрать услугу</a>
+          </div>
+
+          <aside class="reception-well" aria-label="Прямой приём и рейтинг сервиса">
+            <div class="reception-well__top">
+              <span>Прямая запись без форм</span>
+              <span class="num">Ежедневно, с 10:00 до 20:00</span>
+            </div>
+
+            <div class="reception-well__score">
+              <strong class="reception-well__num num">4,9</strong>
+              <div class="reception-well__meta">
+                <span>28 оценок и 24 отзыва на Яндекс Картах</span>
+                <span class="reception-well__positive">100% положительных оценок по ремонту и персоналу</span>
+              </div>
+            </div>
+
+            <div class="reception-well__bar" aria-hidden="true">
+              <span class="reception-well__fill"></span>
+            </div>
+
+            <div class="reception-well__foot">
+              <a class="reception-well__tel num" href="tel:+79313381548">+7 (931) 338-15-48</a>
+              <span>Красное Село, ул. Свободы, 57Т</span>
+            </div>
+          </aside>
+        </div>
+
+        <figure class="hero__media">
+          <div class="hero__frame" data-slot="hero" data-alt="Рабочий бокс БестКарСервис с двумя двухстоечными подъёмниками Nordberg">
+            <img src="assets/images/hero-workshop.jpg" width="930" height="535" alt="Рабочий цех БестКарСервис в Красном Селе с двумя двухстоечными подъёмниками Nordberg и автомобилями в работе" fetchpriority="high">
+          </div>
+          <figcaption class="hero__caption">
+            <strong>Два подъёмника Nordberg в рабочем боксе</strong>
+            <span>71 марка в работе, запчасти под заказ</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 2: Service Directions Switcher (Whitespace transition from Hero) -->
+    <section id="services" class="section section--open" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head--split" data-reveal style="--i: 0">
+          <h2 id="services-title">Шесть узлов ремонта в боксе Nordberg</h2>
+          <p class="lead">Коротко по делу: что делаем на подъёмнике и зачем не тянуть с ремонтом.</p>
+        </div>
+
+        <div class="service-tabs" role="tablist" aria-label="Направления ремонта">
+          <button type="button" class="service-tab is-active" role="tab" id="tab-engine" aria-selected="true" aria-controls="panel-engine">Двигатель</button>
+          <button type="button" class="service-tab" role="tab" id="tab-transmission" aria-selected="false" aria-controls="panel-transmission" tabindex="-1">Коробки и сцепление</button>
+          <button type="button" class="service-tab" role="tab" id="tab-anticor" aria-selected="false" aria-controls="panel-anticor" tabindex="-1">Антикор и пескоструй</button>
+          <button type="button" class="service-tab" role="tab" id="tab-chassis" aria-selected="false" aria-controls="panel-chassis" tabindex="-1">Ходовая и тормоза</button>
+          <button type="button" class="service-tab" role="tab" id="tab-climate" aria-selected="false" aria-controls="panel-climate" tabindex="-1">Кондиционер и электрика</button>
+          <button type="button" class="service-tab" role="tab" id="tab-tires" aria-selected="false" aria-controls="panel-tires" tabindex="-1">Шиномонтаж и стёкла</button>
+        </div>
+
+        <div class="service-panels">
+          <!-- Panel 1: Engine -->
+          <section class="service-panel is-active" role="tabpanel" id="panel-engine" aria-labelledby="tab-engine" tabindex="0">
+            <div class="service-panel__list">
+              <article class="work-item">
+                <h3>Ремонт двигателя и головки блока</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Дефектовка, эндоскопия цилиндров, промер зазоров и сборка.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Убирает жор масла и стук до капитального разрушения.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Замена привода газораспределения и сальников</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Фиксируем валы, меняем ремень, цепь, ролики и сальники.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Спасает клапаны от удара при обрыве или перескоке.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Дизель, турбины и чистка форсунок</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Промываем инжектор, чистим форсунки, делаем раскоксовку.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Возвращает ровный пуск в мороз и заводскую тягу.</dd>
+                  </div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="service-panel__aside">
+              <div class="service-photo" data-slot="svc-engine" data-alt="Замена ремня и фиксация шестерён распредвалов">
+                <img src="assets/images/timing-belt.jpg" width="960" height="1280" alt="Шестерни распредвалов, фиксирующий специнструмент и новый ремень при замене привода газораспределения">
+              </div>
+              <div class="service-aside__bar">
+                <span class="num">Замена привода от 10&nbsp;000&nbsp;₽</span>
+                <a class="btn btn--quiet" href="tel:+79313381548">Уточнить по телефону</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Panel 2: Transmission -->
+          <section class="service-panel" role="tabpanel" id="panel-transmission" aria-labelledby="tab-transmission" tabindex="0">
+            <div class="service-panel__list">
+              <article class="work-item">
+                <h3>Замена масла в автоматических коробках</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Меняем масло, фильтр и поддон, выставляем точный уровень.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Бережёт гидроблок и фрикционы от рывков и перегрева.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Ремонт роботов, автоматов и механики</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Снимаем коробку, меняем изношенные узлы, делаем адаптацию.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Убирает пинки, гул на скорости и пробуксовку при разгоне.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Замена сцепления, мостов и карданов</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Меняем диск, корзину, выжимной подшипник и крестовины.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Передачи включаются чётко, машина не встанет на дороге.</dd>
+                  </div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="service-panel__aside">
+              <div class="service-photo" data-slot="svc-trans" data-alt="Снятый корпус коробки передач в ремонтном боксе">
+                <img src="assets/images/gearbox-clutch.jpg" width="1280" height="960" alt="Снятый корпус коробки передач и привода в цехе БестКарСервис" loading="lazy">
+              </div>
+              <div class="service-aside__bar">
+                <span class="num">Замена сцепления от 10&nbsp;000&nbsp;₽</span>
+                <a class="btn btn--quiet" href="tel:+79313381548">Уточнить по телефону</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Panel 3: Anticorrosion -->
+          <section class="service-panel" role="tabpanel" id="panel-anticor" aria-labelledby="tab-anticor" tabindex="0">
+            <div class="service-panel__list">
+              <article class="work-item">
+                <h3>Пескоструйная очистка кузова</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Снимаем подкрылки и зачищаем ржавчину до чистого металла.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Поверх ржавчины защитный состав только ускоряет коррозию.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Антикор днища, арок и полостей</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Грунтуем металл, проливаем полости и укрываем днище составом.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Защищает пороги и лонжероны от зимних реагентов и влаги.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Сварка кузова и шумоизоляция</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Перевариваем прогнившие участки порогов и арок до антикора.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Сохраняет силовую жёсткость кузова и ресурс автомобиля.</dd>
+                  </div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="service-panel__aside">
+              <div class="service-photo" data-slot="svc-anticor" data-alt="Свежая антикоррозийная обработка днища автомобиля">
+                <img src="assets/images/anticor-fresh.jpg" width="1365" height="1024" alt="Ровное свежее чёрное антикоррозийное покрытие на днище автомобиля на подъёмнике" loading="lazy">
+              </div>
+              <div class="service-aside__bar">
+                <span class="num">Пескоструй от 5&nbsp;000&nbsp;₽ за м²</span>
+                <a class="btn btn--quiet" href="tel:+79313381548">Уточнить по телефону</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Panel 4: Chassis & Brakes -->
+          <section class="service-panel" role="tabpanel" id="panel-chassis" aria-labelledby="tab-chassis" tabindex="0">
+            <div class="service-panel__list">
+              <article class="work-item">
+                <h3>Ремонт тормозной системы</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Меняем диски, колодки и ремкомплекты суппортов, прокачиваем контур.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Убирает биение на руле и сокращает тормозной путь.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Ходовая и ступичные подшипники</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Проверяем люфты, меняем подшипники, шаровые, рычаги и стойки.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Уходят стуки на ямах, резина изнашивается равномерно.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Рулевые рейки и пневмоподвеска</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Ремонтируем рейки, редукторы, гидроусилитель и пневмоэлементы.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Возвращает точное руление без течей и перекоса кузова.</dd>
+                  </div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="service-panel__aside">
+              <div class="service-photo" data-slot="svc-chassis" data-alt="Снятый силовой агрегат и передний подрамник с подвеской в цехе">
+                <img src="assets/images/engine-subframe.jpg" width="1280" height="960" alt="Снятый передний подрамник, подвеска и силовой агрегат в рабочем цехе БестКарСервис" loading="lazy">
+              </div>
+              <div class="service-aside__bar">
+                <span class="num">Замена подшипника от 3&nbsp;000&nbsp;₽</span>
+                <a class="btn btn--quiet" href="tel:+79313381548">Уточнить по телефону</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Panel 5: Climate & Electric -->
+          <section class="service-panel" role="tabpanel" id="panel-climate" aria-labelledby="tab-climate" tabindex="0">
+            <div class="service-panel__list">
+              <article class="work-item">
+                <h3>Заправка и ремонт кондиционера</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Ищем утечку, вакуумируем контур, заправляем фреон и масло.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Пустой контур быстро убивает компрессор кондиционера.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Компьютерная диагностика и электрика</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Читаем ошибки, проверяем датчики и жгуты, ставим парктроники.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Находим точную поломку без замены исправных деталей наугад.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Стартеры, генераторы и печка</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Восстанавливаем зарядку, чиним отопители, промываем радиатор печки.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Уверенный запуск в сырость и тёплый салон зимой.</dd>
+                  </div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="service-panel__aside">
+              <div class="service-photo" data-slot="svc-climate" data-alt="Автоматическая станция заправки кондиционеров Nordberg">
+                <img src="assets/images/ac-station.jpg" width="960" height="1280" alt="Автоматическая станция заправки кондиционеров Nordberg с баллоном хладагента в боксе" loading="lazy">
+              </div>
+              <div class="service-aside__bar">
+                <span class="num">Заправка кондиционера от 3&nbsp;000&nbsp;₽</span>
+                <a class="btn btn--quiet" href="tel:+79313381548">Уточнить по телефону</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Panel 6: Tires & Glass -->
+          <section class="service-panel" role="tabpanel" id="panel-tires" aria-labelledby="tab-tires" tabindex="0">
+            <div class="service-panel__list">
+              <article class="work-item">
+                <h3>Шиномонтаж, балансировка и хранение</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Переобуваем и балансируем колёса, принимаем шины на хранение.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Снимает вибрацию на скорости и бережёт подшипники ступиц.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Замена и вклейка лобовых стёкол</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Срезаем треснувшее стекло, готовим рамку и вклеиваем новое.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Исключает протечки в салон, ржавчину рамки и ночные блики.</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="work-item">
+                <h3>Запчасти под заказ, люки и фаркопы</h3>
+                <dl class="work-dl">
+                  <div class="work-dl__row">
+                    <dt>Что делаем</dt>
+                    <dd>Подбираем детали, ставим фаркопы, чиним люки и топливные баки.</dd>
+                  </div>
+                  <div class="work-dl__row">
+                    <dt>Зачем нужно</dt>
+                    <dd>Запчасти приходят прямо к подъёмнику без поездок по магазинам.</dd>
+                  </div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="service-panel__aside">
+              <div class="service-photo" data-slot="svc-tires" data-alt="Автомобиль в боксе после замены лобового стекла">
+                <img src="assets/images/windshield.jpg" width="1365" height="1024" alt="Кроссовер в тёплом боксе БестКарСервис после установки нового лобового стекла" loading="lazy">
+              </div>
+              <div class="service-aside__bar">
+                <span class="num">Шиномонтаж от 2&nbsp;500&nbsp;₽</span>
+                <a class="btn btn--quiet" href="tel:+79313381548">Уточнить по телефону</a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Feature Stack — Real Workshop & Anticorrosion Proof (Hairline transition) -->
+    <section id="workshop" class="section section--ruled" aria-labelledby="workshop-title">
+      <div class="container feature-stack">
+        <div class="feature-stack__sticky">
+          <h2 id="workshop-title">Цех, пескоструй и антикор без постановки</h2>
+          <p class="lead">Очистка кузова до металла на кантователе, арка до и после защиты, днище на подъёмнике и наш фасад.</p>
+
+          <dl class="workshop-specs">
+            <div class="workshop-specs__row">
+              <dt>Марки в работе</dt>
+              <dd>71 марка: европейские, японские, корейские, китайские и коммерческие авто</dd>
+            </div>
+            <div class="workshop-specs__row">
+              <dt>Запчасти и гарантия</dt>
+              <dd>Подбор и доставка комплектующих под заказ, гарантия на выполненные работы</dd>
+            </div>
+            <div class="workshop-specs__row">
+              <dt>Условия приёма</dt>
+              <dd>Комната ожидания, беспроводной интернет, парковка, доступный вход, можно с питомцем</dd>
+            </div>
+            <div class="workshop-specs__row">
+              <dt>Способы оплаты</dt>
+              <dd>Карта, система быстрых платежей, оплата по коду, наличные и безналичный расчёт</dd>
+            </div>
+          </dl>
+
+          <a class="btn btn--quiet" href="tel:+79313381548">Согласовать осмотр по телефону</a>
+        </div>
+
+        <div class="feature-stack__stream">
+          <button type="button" class="shot-card" data-lightbox-src="assets/images/sandblast-jig.jpg" data-lightbox-caption="Кузов на кантователе после пескоструйной очистки до чистого металла" aria-label="Увеличить фото: кузов после пескоструйной очистки на кантователе">
+            <span class="shot-card__frame shot-card__frame--graded" data-slot="shot-sandblast" data-alt="Кузов автомобиля на кантователе после пескоструйной очистки">
+              <img src="assets/images/sandblast-jig.jpg" width="1365" height="1024" alt="Кузов автомобиля на поворотном кантователе, очищенный пескоструем до чистого металла">
+            </span>
+          </button>
+
+          <div class="before-after" aria-label="Сравнение колёсной арки до и после антикоррозийной обработки">
+            <button type="button" class="shot-card shot-card--pair" data-lightbox-src="assets/images/arch-before.jpg" data-lightbox-caption="Колёсная арка до антикоррозийной обработки" aria-label="Увеличить фото: колёсная арка до обработки">
+              <span class="shot-card__frame shot-card__frame--pair shot-card__frame--graded" data-slot="shot-before" data-alt="Колёсная арка автомобиля до антикоррозийной обработки">
+                <img src="assets/images/arch-before.jpg" width="1280" height="960" alt="Колёсная арка автомобиля и стойка подвески до нанесения антикора">
+              </span>
+            </button>
+
+            <button type="button" class="shot-card shot-card--pair" data-lightbox-src="assets/images/arch-after.jpg" data-lightbox-caption="Та же колёсная арка после антикоррозийной обработки" aria-label="Увеличить фото: колёсная арка после обработки">
+              <span class="shot-card__frame shot-card__frame--pair shot-card__frame--graded" data-slot="shot-after" data-alt="Колёсная арка автомобиля после антикоррозийной обработки">
+                <img src="assets/images/arch-after.jpg" width="1280" height="960" alt="Колёсная арка автомобиля после плотной чёрной антикоррозийной обработки">
+              </span>
+            </button>
+          </div>
+
+          <button type="button" class="shot-card" data-lightbox-src="assets/images/anticor-lift.jpg" data-lightbox-caption="Полная антикоррозийная обработка днища на подъёмнике" aria-label="Увеличить фото: днище автомобиля после полной антикоррозийной обработки">
+            <span class="shot-card__frame shot-card__frame--graded" data-slot="shot-underbody" data-alt="Днище автомобиля на подъёмнике после антикоррозийной обработки">
+              <img src="assets/images/anticor-lift.jpg" width="1280" height="960" alt="Обработанное чёрным защитным составом днище автомобиля на подъёмнике в боксе">
+            </span>
+          </button>
+
+          <button type="button" class="shot-card" data-lightbox-src="assets/images/facade-sign.jpg" data-lightbox-caption="Фасад здания с вывеской БестКарСервис" aria-label="Увеличить фото: фасад и вывеска автосервиса БестКарСервис">
+            <span class="shot-card__frame shot-card__frame--graded" data-slot="shot-facade" data-alt="Фасад здания БестКарСервис с вывеской">
+              <img src="assets/images/facade-sign.jpg" width="1280" height="960" alt="Кирпичное здание автотехцентра с вывеской БестКарСервис, Антикор, Шиномонтаж и телефоном">
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Transparent Price Table inside contained Kiln Smoked Slab (Surface ladder shift, no full-bleed band) -->
+    <section id="prices" class="section section--open" aria-labelledby="prices-title">
+      <div class="container">
+        <div class="price-slab" data-reveal style="--i: 0">
+          <div class="section-head section-head--split">
+            <h2 id="prices-title">13 расценок из карточки на Яндекс Картах</h2>
+            <p class="lead">Обновлено 3 ноября. Точную смету мастер называет после осмотра машины.</p>
+          </div>
+
+          <div class="price-wrap">
+            <table class="price-table">
+              <caption class="visually-hidden">Перечень ориентировочных цен на услуги автотехцентра БестКарСервис</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Услуга</th>
+                  <th scope="col">Состав</th>
+                  <th scope="col" class="price-table__cost-head">Ориентир</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Услуга">Шиномонтаж</td>
+                  <td data-label="Состав">Комплекс от 2&nbsp;500 до 8&nbsp;000&nbsp;₽ по диаметру</td>
+                  <td data-label="Ориентир" class="num">2&nbsp;500&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Заправка и ремонт кондиционера</td>
+                  <td data-label="Состав">Поиск утечки, фреон и масло на станции</td>
+                  <td data-label="Ориентир" class="num">3&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Замена ступичного подшипника</td>
+                  <td data-label="Состав">Перепрессовка и установка (1 шт.)</td>
+                  <td data-label="Ориентир" class="num">3&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Замена топливного бака</td>
+                  <td data-label="Состав">Демонтаж и установка нового бака</td>
+                  <td data-label="Ориентир" class="num">3&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Ремонт тормозной системы</td>
+                  <td data-label="Состав">Замена тормозных дисков</td>
+                  <td data-label="Ориентир" class="num">4&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Замена лобового стекла</td>
+                  <td data-label="Состав">Срезка старого и вклейка нового стекла</td>
+                  <td data-label="Ориентир" class="num">4&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Пескоструйная обработка</td>
+                  <td data-label="Состав">Очистка кузова от коррозии (1 м²)</td>
+                  <td data-label="Ориентир" class="num">5&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Замена привода газораспределения</td>
+                  <td data-label="Состав">Ремень или цепь и комплект роликов</td>
+                  <td data-label="Ориентир" class="num">10&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Замена сцепления</td>
+                  <td data-label="Состав">Снятие коробки и установка комплекта</td>
+                  <td data-label="Ориентир" class="num">10&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Замена заднего сальника коленвала</td>
+                  <td data-label="Состав">Снятие трансмиссии и замена сальника</td>
+                  <td data-label="Ориентир" class="num">10&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Капитальный ремонт двигателя</td>
+                  <td data-label="Состав">Дефектовка, восстановление и сборка мотора</td>
+                  <td data-label="Ориентир" class="num">50&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Антикоррозийная обработка</td>
+                  <td data-label="Состав">Антикор с пескоструем проблемных мест</td>
+                  <td data-label="Ориентир" class="num">50&nbsp;000&nbsp;₽</td>
+                </tr>
+                <tr>
+                  <td data-label="Услуга">Комплект замены масла в автомате</td>
+                  <td data-label="Состав">Оригинальный набор для коробок Фольксваген и Ауди</td>
+                  <td data-label="Ориентир" class="num">55&nbsp;000&nbsp;₽</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="price-foot">
+              <p class="legal-note">Цены носят справочный характер и не являются публичной офертой (ст. 437 ГК РФ).</p>
+              <a class="btn btn--quiet" href="tel:+79313381548">Рассчитать работу по звонку</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Unboxed Kiln Statement Lead + Hairline Excerpts (Legally compliant 152-FZ) -->
+    <section id="reviews" class="section section--open" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head section-head--split" data-reveal style="--i: 0">
+          <h2 id="reviews-title">4,9 из 5 в 24 отзывах на Яндекс Картах</h2>
+          <p class="lead">Персонал 100% положительно (16 отзывов), ремонт 100% положительно (10 отзывов).</p>
+        </div>
+
+        <figure class="review-statement" data-reveal style="--i: 1">
+          <blockquote class="review-statement__quote">
+            <p>«Не первый раз приезжаю в этот сервис: доволен скоростью, ценником и качеством работ. Приятный коллектив, грамотное и понятное объяснение проблемных мест, найденных в процессе ремонта.»</p>
+          </blockquote>
+          <figcaption class="review-statement__byline">
+            <cite>Алексей</cite>
+            <time datetime="2026-07-31">31 июля 2026</time>
+          </figcaption>
+        </figure>
+
+        <div class="reviews-trio" data-reveal style="--i: 2">
+          <article class="review-excerpt">
+            <blockquote>
+              <p>«Отдавали машину на время отпуска, сделали большой спектр работ качественно, в срок и по демократичной цене. Отдельное спасибо Сергею.»</p>
+            </blockquote>
+            <footer class="review-excerpt__meta">
+              <cite>Михаил Ч.</cite>
+              <time datetime="2026-09-28">28 сентября 2026</time>
+            </footer>
+          </article>
+
+          <article class="review-excerpt">
+            <blockquote>
+              <p>«Если поломка серьёзная, обстоятельно всё расскажут и объяснят. Не надо искать запчасти: всё нужное привозят в короткое время.»</p>
+            </blockquote>
+            <footer class="review-excerpt__meta">
+              <cite>Сергей Б.</cite>
+              <time datetime="2026-05-03">3 мая 2026</time>
+            </footer>
+          </article>
+
+          <article class="review-excerpt">
+            <blockquote>
+              <p>«Обращался первый раз. Оперативно и по делу: договорились и сделали в срок, без дополнительных навязываний.»</p>
+            </blockquote>
+            <footer class="review-excerpt__meta">
+              <cite>Андрей В.</cite>
+              <time datetime="2026-08-30">30 августа 2026</time>
+            </footer>
+          </article>
+        </div>
+
+        <div class="reviews-foot">
+          <p class="legal-note">Источник отзывов: открытая карточка «БестКарСервис» на Яндекс Картах (декабрь 2026). Имена авторов обезличены по ст. 10.1 152-ФЗ.</p>
+          <a class="btn btn--quiet" href="https://yandex.ru/maps/org/bestkarservis/14552169450/reviews/" target="_blank" rel="noopener noreferrer">Все 24 отзыва на Яндекс Картах</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Contacts & Route (Hairline split close) -->
+    <section id="contacts" class="section section--ruled" aria-labelledby="contacts-title">
+      <div class="container contacts-grid">
+        <div class="contacts-lead" data-reveal style="--i: 0">
+          <h2 id="contacts-title">Прямой номер бокса на Свободы, 57Т</h2>
+          <p class="lead">Без веб-форм и файлов cookie. Позвоните заранее, чтобы согласовать свободный подъёмник.</p>
+
+          <a class="contacts-phone num" href="tel:+79313381548">+7 (931) 338-15-48</a>
+
+          <div class="contacts-actions">
+            <a class="btn btn--quiet" href="https://yandex.ru/maps/?rtext=~59.731551,30.060973" target="_blank" rel="noopener noreferrer">Маршрут на Яндекс Картах</a>
+            <button type="button" class="btn btn--quiet" id="copy-coords" data-coords="59.731551, 30.060973">Скопировать координаты</button>
+          </div>
+        </div>
+
+        <dl class="contacts-dl" data-reveal style="--i: 1">
+          <div class="contacts-dl__row">
+            <dt>Адрес техцентра</dt>
+            <dd>Санкт-Петербург, Красное Село, улица Свободы, 57Т, 198320</dd>
+          </div>
+          <div class="contacts-dl__row">
+            <dt>Ориентир</dt>
+            <dd>420 м от остановки «Улица Свободы», 440 м от остановки «Улица Юных Пионеров»</dd>
+          </div>
+          <div class="contacts-dl__row">
+            <dt>График работы</dt>
+            <dd class="num">Ежедневно, с 10:00 до 20:00 (без выходных)</dd>
+          </div>
+          <div class="contacts-dl__row">
+            <dt>Координаты навигатора</dt>
+            <dd class="num">59.731551, 30.060973</dd>
+          </div>
+          <div class="contacts-dl__row">
+            <dt>Карточка в картах</dt>
+            <dd><a href="https://yandex.ru/maps/org/bestkarservis/14552169450/" target="_blank" rel="noopener noreferrer">Подтверждённая страница «БестКарСервис» на Яндекс Картах</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- Letter-close Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-signoff">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="БестКарСервис, наверх">
+            <span class="brand__badge">
+              <img src="assets/images/logo-orig.jpg" width="32" height="32" alt="Логотип БестКарСервис">
+            </span>
+            <span class="brand__name">БестКарСервис</span>
+          </a>
+          <p class="footer-place">Автотехцентр, антикор и шиномонтаж. Санкт-Петербург, Красное Село.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Ссылки в подвале">
+          <a href="#services">Услуги</a>
+          <a href="#workshop">Цех</a>
+          <a href="#prices">Прайс</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contacts">Контакты</a>
+          <a href="privacy.html">Политика конфиденциальности</a>
+        </nav>
+      </div>
+
+      <div class="footer-legal">
+        <p class="footer-legal__req">
+          Реквизиты оператора (заполнить перед запуском): <span class="placeholder-field">[Указать ИП / ООО]</span>, ИНН <span class="placeholder-field">[Указать ИНН]</span>, ОГРН / ОГРНИП <span class="placeholder-field">[Указать ОГРН / ОГРНИП]</span>, юридический адрес <span class="placeholder-field">[Указать юридический адрес]</span>, электронная почта <span class="placeholder-field">[Указать e-mail]</span>.
+        </p>
+        <p class="footer-legal__offer">
+          Информация на сайте носит справочный характер и не является публичной офертой (ст. 437 ГК РФ). Сайт не использует файлы cookie, сторонние виджеты и веб-формы сбора персональных данных.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native accessible Photo Lightbox -->
+  <dialog class="lightbox" id="photo-lightbox" aria-label="Просмотр фотографии крупным планом">
+    <div class="lightbox__inner">
+      <div class="lightbox__bar">
+        <p class="lightbox__caption" id="lightbox-caption"></p>
+        <button class="btn btn--quiet lightbox__close" type="button" data-lightbox-close aria-label="Закрыть просмотр фотографии">Закрыть</button>
+      </div>
+      <img class="lightbox__img" id="lightbox-img" src="assets/images/facade-sign.jpg" alt="">
+    </div>
+  </dialog>
+
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
